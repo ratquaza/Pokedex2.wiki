@@ -4,7 +4,7 @@
 
 `Name` - Display name of the Pokemon (e.g. "Mr. Mime").
 
-`IsDefault` - Is the default form of the Pokemon.
+`IsDefault` - Whether the Pokemon is the default form for the species.
 
 `IsBaby` - Whether the Pokemon is a baby or not.
 
