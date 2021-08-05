@@ -8,7 +8,7 @@
 
 `IsBaby` - Whether the Pokemon is a baby or not.
 
-`Arctype` - The '[Arctype](https://github.com/ratquaza/Pokedex2/wiki/Arctype-Enum)' of the Pokemon.
+`Arctype` - The [Arctype](https://github.com/ratquaza/Pokedex2/wiki/Arctype-Enum) of the Pokemon.
 
 `Types[]` - The Pokemon's typing. If it is monotype, both values are the same.
 
