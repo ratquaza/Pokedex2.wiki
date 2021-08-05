@@ -23,3 +23,5 @@
 `GetForm(string)` - Returns a `Pokemon` by the form name, if it exists. 
 
 `GetSprite(bool front = true, bool female = false, bool shiny = false)` - Returns the sprite that matches the criteria. If the Pokemon has no gender differences, the Male sprites will be returned.
+
+`GetEvolutions()` - Returns a `string[]` of the names of the Pokemon it can evolve into. Returns an empty array on Pokemon with no evolutions, or Pokemon that are not the default form.
